@@ -10,3 +10,4 @@ overrides:
   # These consumers only use the retained minimatch(path, pattern[, options]) API.
   '@ts-morph/common@0.28.1>minimatch': '11.0.3'
   '@typescript-eslint/typescript-estree@8.64.0>minimatch': '11.0.3'
+  cross-spawn@>=7.0.0 <7.1.1: '7.1.1'
