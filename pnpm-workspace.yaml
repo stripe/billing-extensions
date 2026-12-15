@@ -8,6 +8,7 @@ overrides:
   # GHSA-g3hv-75wg-m249: glob 13 expects RegExp parts; glob 14 supports minimatch 11.
   '@npmcli/package-json@7.0.5>glob': '14.0.6'
   # These consumers only use the retained minimatch(path, pattern[, options]) API.
-  '@ts-morph/common@0.28.1>minimatch': '11.0.3'
-  '@typescript-eslint/typescript-estree@8.64.0>minimatch': '11.0.3'
+  '@ts-morph/common@0.28.1>minimatch': '11.0.10'
+  '@typescript-eslint/typescript-estree@8.64.0>minimatch': '11.0.10'
+  minimatch@>=11.0.0 <11.0.10: '11.0.10'
   cross-spawn@>=7.0.0 <7.1.1: '7.1.1'
